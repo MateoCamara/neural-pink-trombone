@@ -99,12 +99,20 @@ This approach demonstrates the potential of integrating articulatory information
 
 Please cite this work as:
 
-@article{camara2024decoding,
+```bibtex
+@inproceedings{camara2024decoding,
   title={Decoding Vocal Articulations from Acoustic Latent Representations},
   author={C{\'a}mara, Mateo and Marcos, Fernando and Blanco, Jos{\'e} Luis},
-  journal={arXiv preprint arXiv:2406.14379},
-  year={2024}
+  booktitle={Audio Engineering Society Convention 156},
+  address={Madrid, Spain},
+  note={Express Paper 251},
+  month=jun,
+  year={2024},
+  url={https://aes2.org/publications/elibrary-page/?id=22596}
 }
+```
+
+Paper: <https://aes2.org/publications/elibrary-page/?id=22596> (preprint: [arXiv:2406.14379](https://arxiv.org/abs/2406.14379)). Audio examples: <https://mateocamara.github.io/neural-pink-trombone/>.
 
 ## License
 
